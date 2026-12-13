@@ -40,8 +40,8 @@ I am building hands-on projects with **ROS 2**, **Python** and **computer vision
 
 | Project | What it does | Tech |
 | --- | --- | --- |
-| [Emotion detection](https://github.com/Akshayjs003/EMOTION-DETECTION) | Detects faces in a webcam feed and classifies 5 emotions in real time | Python, OpenCV, Keras |
-| [Face mask detection](https://github.com/Akshayjs003/Face-Mask-Finder) | Trains a MobileNetV2 classifier and detects masks in live video | Python, TensorFlow, OpenCV |
+| [emotion-recognition-opencv](https://github.com/Akshayjs003/EMOTION-DETECTION) | Detects faces in a webcam feed and classifies 5 emotions in real time | Python, OpenCV, Keras |
+| [face-mask-detection-mobilenetv2](https://github.com/Akshayjs003/Face-Mask-Finder) | Trains a MobileNetV2 classifier and detects masks in live video | Python, TensorFlow, OpenCV |
 
 Robotics projects with ROS 2 are in progress and will be added here as they are completed.
 
