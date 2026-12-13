@@ -1,140 +1,54 @@
-<h1 align="center">Hi 👋, I'm AKSHAY PRAKASH J S</h1>
-<h3 align="center">Robotics And Automation Engineer</h3>
-<p align="left">
-  <img
-    src="https://komarev.com/ghpvc/?username=Akshayjs003&label=Profile%20views&color=0e75b6&style=flat"
-    alt="Akshayjs003"
-  />
+<h1 align="center">Akshay Prakash J S</h1>
+<p align="center">
+  <b>M.Sc. student at TU Chemnitz · Robotics &amp; Automation · ROS 2 · Python · Computer Vision</b><br>
+  Looking for <b>Werkstudent</b> (working student) and <b>internship</b> roles in robotics and automation in Germany
 </p>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/akshay-prakash-j-s-466bb91b5" target="blank"
-    ><img
-      align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-      alt="Akshayjs003"
-      height="30"
-      width="40"
-  /></a>
-  <a href="https://www.kaggle.com/akshayprakashjs" target="blank"
-    ><img
-      align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg"
-      alt="Akshayjs003"
-      height="30"
-      width="40"
-  /></a>
-  <a href="https://instagram.com/3huntur_5chronicles" target="blank"
-    ><img
-      align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-      alt="3huntur_5chronicles"
-      height="30"
-      width="40"
-  /></a>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/akshay-prakash-j-s-466bb91b5"><img src="https://img.shields.io/badge/LinkedIn-Akshay%20Prakash%20J%20S-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Location-Chemnitz%2C%20Germany-2E7D32?style=flat&logo=googlemaps&logoColor=white" alt="Location: Chemnitz, Germany">
+  <img src="https://img.shields.io/badge/Open%20to-Werkstudent%20%7C%20Internship-F57C00?style=flat" alt="Open to Werkstudent and internship roles">
 </p>
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer">
-    <img
-      src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg"
-      alt="arduino"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.ros.org/" target="_blank" rel="noreferrer">
-    <img
-      src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Ros_logo.svg"
-      alt="ros2"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg"
-      alt="c"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg"
-      alt="linux"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg"
-      alt="opencv"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
-      alt="python"
-      width="40"
-      height="40"
-    />
-     </a>
-  <a href="https://www.r-project.org" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.r-project.org/Rlogo.png"
-      alt="python"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg"
-      alt="pytorch"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg"
-      alt="tensorflow"
-      width="40"
-      height="40"
-    />
-     </a>
-  <a href="https://www.kuka.com/en-in/products/robotics-systems/industrial-robots" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.kuka.com/-/media/kuka-corporate/images/home/logos/kuka_logo.svg?rev=-1&hash=D89635BD83E7413E2F1D8545163A3AA1"
-      alt="KUKA ROBOT PROGRAMMING"
-      width="40"
-      height="40"
-    />
-      </a>
-  <a href="https://www.mitsubishielectric.com/fa/products/cnt/plc/" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.mitsubishielectric.com/fa/shared/gws0001/img/me_logo.svg"
-      alt="PLC,HMI AND ROBOT PROGRAMMING"
-      width="40"
-      height="40"
-    />
-  </a>
-</p>
+
+---
+
+## About me
+
+I am a Master's student at **Technische Universität Chemnitz**, focusing on robotics and automation, with previous industry experience at **Motherson Robis**.
+
+I am building hands-on projects with **ROS 2**, **Python** and **computer vision**, and documenting them here so the progress is visible.
+
+## Education
+
+**M.Sc. student**, Technische Universität Chemnitz, Germany
+
+## Tech stack
+
+**Working with**
+
 <p>
-  <img
-    align="center"
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=Akshayjs003&show_icons=true&locale=en&layout=compact"
-    alt="Akshayjs003"
-  />
+  <img src="https://skillicons.dev/icons?i=python,opencv,tensorflow,git&theme=light" alt="Python, OpenCV, TensorFlow, Git">
 </p>
+
+**Currently learning**
+
 <p>
-  <img
-    align="center"
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Akshayjs003&"
-    alt="Akshayjs003"
-  />
+  <img src="https://skillicons.dev/icons?i=ros,cpp,matlab,linux&theme=light" alt="ROS, C++, MATLAB, Linux">
 </p>
+
+## Projects
+
+| Project | What it does | Tech |
+| --- | --- | --- |
+| [Emotion detection](https://github.com/Akshayjs003/EMOTION-DETECTION) | Detects faces in a webcam feed and classifies 5 emotions in real time | Python, OpenCV, Keras |
+| [Face mask detection](https://github.com/Akshayjs003/Face-Mask-Finder) | Trains a MobileNetV2 classifier and detects masks in live video | Python, TensorFlow, OpenCV |
+
+Robotics projects with ROS 2 are in progress and will be added here as they are completed.
+
+## Career interests
+
+Robotics software · Autonomous mobile robots · Industrial automation · Robot perception and computer vision · AI for robotics
+
+## Contact
+
+The best way to reach me is [LinkedIn](https://www.linkedin.com/in/akshay-prakash-j-s-466bb91b5).
